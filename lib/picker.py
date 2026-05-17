@@ -43,6 +43,7 @@ class Api:
         if to_print:
             print(resp)
         window.destroy()
+        sys.exit()
 
     def error(self):
         raise Exception('This is a Python exception')
@@ -79,5 +80,4 @@ if __name__ == '__main__':
        height=450,
        easy_drag = False,
        resizable=False)
-    window.closing += on_closing
     webview.start(http_server=True)
